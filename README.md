@@ -7,11 +7,11 @@
   </a>
 </p>
 
-Building **[Asterism](https://github.com/medicalissue/asterism)** — run
+Building **[Asterism](https://github.com/medicalissue/asterism)**: run
 your AI agents 24/7 on hardware you already own.
 
-An instance's CPU and RAM anchor on one of your devices; its disk, GPU,
-and volumes attach from the others over an encrypted mesh. Open-source
-client, Rust, early and moving fast.
+An instance's CPU and RAM anchor on one of your devices; its disk and
+volumes attach from the others over an encrypted mesh. Open-source
+client, written in Rust.
 
 [asterism.run](https://asterism.run)
