@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://github.com/medicalissue/asterism">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/medicalissue/asterism/master/assets/logo/asterism-wordmark-dark.svg">
-      <img src="https://raw.githubusercontent.com/medicalissue/asterism/master/assets/logo/asterism-wordmark.svg" alt="Asterism" width="300">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/medicalissue/asterism/main/assets/logo/asterism-wordmark-dark.svg">
+      <img src="https://raw.githubusercontent.com/medicalissue/asterism/main/assets/logo/asterism-wordmark.svg" alt="Asterism" width="300">
     </picture>
   </a>
 </p>
